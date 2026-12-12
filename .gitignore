@@ -1,0 +1,4 @@
+exams.json
+*.tmp
+__pycache__/
+.env
