@@ -1,0 +1,139 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT – MẪU 001
+
+PHẦN I
+Câu 1: Đạo hàm của $y=x^3-3x$ là
+A. $3x^2-3$
+B. $3x^2$
+C. $x^2-3$
+D. $3x-3$
+Đáp án: A
+Lời giải: Áp dụng quy tắc đạo hàm lũy thừa: $(x^3)'=3x^2$, $(3x)'=3$.
+Câu 2: Hàm số $y=x^3-3x$ đồng biến trên khoảng nào?
+A. $(-1;1)$
+B. $(1;+\infty)$
+C. $(-2;0)$
+D. $(0;2)$
+Đáp án: B
+Lời giải: $y'=3(x^2-1)>0$ khi $x<-1$ hoặc $x>1$.
+Câu 3: Đồ thị minh họa bên dưới có tiệm cận ngang nào?
+Hình: /sample-graph.svg
+A. $y=0$
+B. $x=1$
+C. $y=2$
+D. $x=2$
+Đáp án: C
+Lời giải: Đồ thị của $y=2+1/(x-1)$ tiến tới đường $y=2$ khi $x$ tiến ra vô cực.
+Câu 4: Nguyên hàm của $2x$ là
+A. $2x^2+C$
+B. $x+C$
+C. $2+C$
+D. $x^2+C$
+Đáp án: D
+Lời giải: Vì $(x^2)'=2x$.
+Câu 5: Tính $\int_0^1 3x^2\,dx$.
+A. $1$
+B. $2$
+C. $3$
+D. $0$
+Đáp án: A
+Lời giải: $\int_0^1 3x^2\,dx=[x^3]_0^1=1$.
+Câu 6: Trong không gian, độ dài vectơ $(2;3;6)$ bằng
+A. $5$
+B. $7$
+C. $11$
+D. $49$
+Đáp án: B
+Lời giải: Độ dài bằng $\sqrt{4+9+36}=7$.
+Câu 7: Mặt phẳng $2x-y+3z-4=0$ có vectơ pháp tuyến nào?
+A. $(1;2;3)$
+B. $(2;1;3)$
+C. $(2;-1;3)$
+D. $(2;-1;-4)$
+Đáp án: C
+Lời giải: Các hệ số của $x,y,z$ là tọa độ vectơ pháp tuyến.
+Câu 8: Mặt cầu tâm $I(1;2;3)$ bán kính 2 có phương trình nào?
+A. $x^2+y^2+z^2=4$
+B. $(x-1)^2+(y-2)^2+(z-3)^2=2$
+C. $(x+1)^2+(y+2)^2+(z+3)^2=4$
+D. $(x-1)^2+(y-2)^2+(z-3)^2=4$
+Đáp án: D
+Lời giải: Dùng phương trình mặt cầu tâm $I(a;b;c)$ bán kính $R$ với vế phải $R^2=4$.
+Câu 9: Nghiệm của $2^x=8$ là
+A. $3$
+B. $4$
+C. $2$
+D. $8$
+Đáp án: A
+Lời giải: $8=2^3$ nên $x=3$.
+Câu 10: Cấp số cộng có $u_1=2,d=3$. Tính $u_5$.
+A. $12$
+B. $14$
+C. $15$
+D. $17$
+Đáp án: B
+Lời giải: $u_5=u_1+4d=2+12=14$.
+Câu 11: Cho mẫu ghép nhóm [0;2), [2;4) có tần số lần lượt 3 và 1. Số trung bình là
+A. $1$
+B. $2$
+C. $1,5$
+D. $3$
+Đáp án: C
+Lời giải: Trung điểm hai nhóm là 1 và 3. Trung bình bằng $(3\cdot1+1\cdot3)/4=1,5$.
+Câu 12: Cho $P(A)=0,6$, $P(B|A)=0,5$. Tính $P(A\cap B)$.
+A. $0,1$
+B. $0,5$
+C. $0,6$
+D. $0,3$
+Đáp án: D
+Lời giải: Theo công thức nhân xác suất, $P(A\cap B)=0,6\cdot0,5=0,3$.
+
+PHẦN II
+Câu 1: Cho $f(x)=x^3-3x+2$.
+a. $f'(x)=3x^2-3$
+b. Hàm số nghịch biến trên $(-1;1)$
+c. $f(1)=2$
+d. Giá trị lớn nhất trên $[-1;1]$ bằng 4.
+Đáp án: Đ Đ S Đ
+Lời giải: Đạo hàm $3(x^2-1)$ âm trên $(-1;1)$. $f(1)=0$, $f(-1)=4$. Do nghịch biến nên giá trị lớn nhất bằng 4.
+Câu 2: Cho hình lập phương $ABCD.A'B'C'D'$ cạnh 2 như hình.
+Hình: /sample-cube.svg
+a. $AC=2\sqrt2$
+b. $AA'=2$
+c. $AC'=4$
+d. Thể tích bằng 8.
+Đáp án: Đ Đ S Đ
+Lời giải: Đường chéo mặt $AC=\sqrt{2^2+2^2}=2\sqrt2$. Đường chéo khối $AC'=2\sqrt3$, không bằng 4. Thể tích $2^3=8$.
+Câu 3: Cho $f(x)=2x+1$ trên $[0;2]$.
+a. Một nguyên hàm là $x^2+x$
+b. $\int_0^2 f(x)dx=6$
+c. Diện tích dưới đồ thị bằng 4
+d. $f(2)=5$
+Đáp án: Đ Đ S Đ
+Lời giải: Nguyên hàm $F=x^2+x$. Tích phân bằng $F(2)-F(0)=6$. Vì $f>0$, diện tích cũng bằng 6. $f(2)=5$.
+Câu 4: Một hộp có 3 bi đỏ và 2 bi xanh, lấy ngẫu nhiên hai bi không hoàn lại.
+a. Xác suất bi đầu đỏ bằng $3/5$
+b. Nếu bi đầu đỏ, xác suất bi sau đỏ bằng $1/2$
+c. Xác suất cả hai đỏ bằng $3/10$
+d. Xác suất hai bi khác màu bằng $1/2$
+Đáp án: Đ Đ Đ S
+Lời giải: Sau khi lấy bi đỏ còn 2 đỏ trong 4 bi. Xác suất hai đỏ là $3/5\cdot2/4=3/10$. Hai bi khác màu có xác suất $3/5\cdot2/4+2/5\cdot3/4=3/5$.
+
+PHẦN III
+Câu 1: Một vật chuyển động với vận tốc $v(t)=3t^2+2$ (m/s). Tính quãng đường trong 2 giây đầu (m).
+Đáp án: 12
+Lời giải: Vận tốc dương. Quãng đường $\int_0^2(3t^2+2)dt=[t^3+2t]_0^2=12$.
+Câu 2: Một tấm bìa hình vuông cạnh 12 cm, cắt bốn góc hình vuông cạnh $x$ rồi gấp thành hộp không nắp. Tính thể tích lớn nhất (cm³).
+Đáp án: 128
+Lời giải: $V=x(12-2x)^2$, $0<x<6$. $V'=(12-2x)(12-6x)$ đổi dấu từ dương sang âm tại $x=2$. Vậy $V_{max}=2\cdot8^2=128$.
+Câu 3: Tính khoảng cách từ $M(1;2;3)$ đến mặt phẳng $x+2y+2z-2=0$.
+Đáp án: 3
+Lời giải: $d=|1+4+6-2|/\sqrt{1+4+4}=9/3=3$.
+Câu 4: Một lớp có 60% học sinh nữ. Trong nhóm nữ có 80% đạt yêu cầu, trong nhóm nam có 50% đạt yêu cầu. Tính xác suất chọn được học sinh đạt yêu cầu (dạng thập phân).
+Đáp án: 0,68
+Lời giải: Theo xác suất toàn phần: $0,6\cdot0,8+0,4\cdot0,5=0,68$.
+Câu 5: Tính diện tích hình phẳng giới hạn bởi $y=4-x^2$, trục hoành và hai đường $x=0,x=2$. Làm tròn đến hàng phần trăm.
+Đáp án: 5,33
+Lời giải: Trên đoạn đã cho hàm không âm. $S=[4x-x^3/3]_0^2=16/3\approx5,33$.
+Câu 6: Một mẫu ghép nhóm [0;10), [10;20), [20;30) có tần số 2, 6, 2. Tính phương sai của mẫu.
+Đáp án: 40
+Lời giải: Trung điểm là 5,15,25; trung bình 15. Phương sai $[2(5-15)^2+6(15-15)^2+2(25-15)^2]/10=40$.
