@@ -1,0 +1,371 @@
+body:has(.student-library),
+body:has(.student-review),
+body:has(.exam-layout) {
+  background: #f4f7fa;
+}
+
+body:has(.student-library) > header strong {
+  color: #183a34;
+  font-size: clamp(.88rem, 1.8vw, 1.12rem);
+  letter-spacing: -.02em;
+}
+
+body:has(.student-library) > header nav {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+body:has(.student-library) > header nav button {
+  margin: 0;
+}
+
+body:has(.student-library) > main {
+  max-width: 1200px;
+  padding: clamp(14px, 3vw, 38px) clamp(12px, 3vw, 32px);
+}
+
+.student-library {
+  --study-ink: #183a34;
+  --study-muted: #4b625d;
+  --study-line: #d8e5e1;
+}
+
+.student-library .library-intro {
+  isolation: isolate;
+  min-height: 254px;
+  display: flex;
+  align-items: center;
+  padding: clamp(22px, 4.7vw, 54px);
+  background: #e7f3ee;
+  border: 1px solid #d5e9e1;
+  border-radius: 22px;
+  color: var(--study-ink);
+}
+
+.student-library .library-intro > div {
+  position: relative;
+  z-index: 1;
+  max-width: 60%;
+}
+
+.student-library .library-intro::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 56%;
+  z-index: -1;
+  background-image: linear-gradient(#39806f16 1px, transparent 1px),
+    linear-gradient(90deg, #39806f16 1px, transparent 1px);
+  background-size: 24px 24px;
+  mask-image: linear-gradient(90deg, transparent, black 55%);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.student-library .library-intro::after {
+  display: block;
+  right: 3%;
+  bottom: 0;
+  top: auto;
+  width: 37%;
+  height: 90%;
+  background-size: contain;
+  background-position: center bottom;
+  z-index: 0;
+}
+
+.student-library .library-intro small {
+  display: block;
+  color: #356859;
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.student-library .library-intro h1 {
+  margin: .5rem 0 .65rem;
+  font-size: clamp(2rem, 4.2vw, 3.4rem);
+  letter-spacing: -.045em;
+  line-height: 1.06;
+}
+
+.student-library .library-intro p {
+  color: var(--study-muted);
+  line-height: 1.55;
+  margin: 0;
+  max-width: 50ch;
+}
+
+.student-library .library-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 355px);
+  align-items: center;
+  gap: 14px;
+  margin: clamp(24px, 3.4vw, 42px) 0 16px;
+}
+
+.student-library .library-toolbar h2 {
+  margin: 0;
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+  letter-spacing: -.025em;
+  line-height: 1.2;
+}
+
+.student-library .library-toolbar input {
+  width: 100%;
+  padding: 12px 14px;
+  min-height: 45px;
+  border-color: var(--study-line);
+  border-radius: 10px;
+}
+
+.student-library .library-content {
+  display: grid;
+  grid-template-columns: minmax(194px, 230px) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(12px, 2.4vw, 26px);
+}
+
+.student-library .library-filters {
+  display: grid;
+  gap: 12px;
+  padding: 17px;
+  color: var(--study-ink);
+  background: white;
+  border: 1px solid var(--study-line);
+  border-radius: 14px;
+}
+
+.student-library .library-filter + .library-filter {
+  padding-top: 12px;
+  border-top: 1px solid var(--study-line);
+}
+
+.student-library .library-filter h3 {
+  font-size: .875rem;
+  font-weight: 750;
+  margin: 0 0 7px;
+}
+
+.student-library .grade-tabs {
+  display: grid;
+  gap: 3px;
+  margin: 0;
+}
+
+.student-library .grade-tabs button {
+  border: 1px solid transparent;
+  border-radius: 7px;
+  text-align: left;
+  color: var(--study-muted);
+  padding: 9px 10px;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 600;
+}
+
+.student-library .grade-tabs button:hover {
+  background: #f2f7f5;
+}
+
+.student-library .grade-tabs button[aria-pressed="true"] {
+  color: #175649;
+  background: #e9f4ef;
+  border-color: #cde7dd;
+}
+
+.student-library .library-count {
+  margin: 2px 0 10px;
+  color: var(--study-muted);
+  font-size: .875rem;
+}
+
+.student-library .exam-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 14px;
+  padding: 16px;
+  margin-bottom: 9px;
+  border: 1px solid var(--study-line);
+  border-radius: 12px;
+}
+
+.student-library .exam-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  border-radius: 9px;
+  background: #eef2ff;
+  color: #3153a2;
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+}
+
+.student-library .exam-row[data-category="graduation"] .exam-icon {
+  background: #e7f4ed;
+  color: #28715e;
+}
+
+.student-library .exam-info small {
+  display: block;
+  color: var(--study-muted);
+  font-size: .84rem;
+}
+
+.student-library .exam-info h3 {
+  font-size: clamp(1rem, 1.5vw, 1.12rem);
+  line-height: 1.35;
+  margin: 3px 0 4px;
+  overflow-wrap: anywhere;
+}
+
+.student-library .exam-info span {
+  color: #4c5e69;
+  font-size: .875rem;
+}
+
+.student-library .exam-row button,
+.student-library .exam-pdf-link {
+  min-width: 92px;
+  min-height: 41px;
+  margin: 0;
+  border-radius: 8px;
+}
+
+.student-library .library-empty {
+  margin: 0;
+  padding: 20px;
+  border-color: var(--study-line);
+}
+
+.student-library .library-empty p {
+  margin: 0 0 6px;
+}
+
+.student-library .library-empty button {
+  margin: 7px 0 0;
+}
+
+.student-library .developer-credit {
+  text-align: left;
+  border-top: 1px solid var(--study-line);
+  margin-top: 22px;
+  padding-top: 16px;
+  color: var(--study-muted);
+}
+
+.exam-layout .exam-titlebar h2 {
+  color: #183a34;
+  font-size: clamp(.91rem, 1.5vw, 1.12rem);
+}
+
+.exam-layout .exam-sidebar {
+  background: #fcfefd;
+  border-color: #d8e5e1;
+}
+
+.exam-layout .timer {
+  background: #14594c;
+}
+
+.exam-layout .navgrid button.done,
+.exam-layout .navline.done {
+  background: #e8f5ef;
+  border-color: #83b8a7;
+  color: #175649;
+}
+
+.student-review .hero {
+  border-left-color: #14594c;
+  border-radius: 14px;
+}
+
+.student-review .hero h1 {
+  color: #14594c;
+}
+
+@media (max-width: 700px) {
+  .student-library .library-intro {
+    min-height: 210px;
+  }
+
+  .student-library .library-intro > div {
+    max-width: 73%;
+  }
+
+  .student-library .library-intro::after {
+    width: 30%;
+    right: 1%;
+  }
+
+  .student-library .library-content {
+    grid-template-columns: 1fr;
+  }
+
+  .student-library .library-filters {
+    gap: 9px;
+    padding: 12px;
+  }
+
+  .student-library .grade-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .student-library .grade-tabs button {
+    min-height: 40px;
+    padding: 7px 9px;
+  }
+
+  .student-library .library-filter + .library-filter {
+    padding-top: 9px;
+  }
+}
+
+@media (max-width: 480px) {
+  body:has(.student-library) > header {
+    padding: 10px 12px;
+  }
+
+  body:has(.student-library) > header nav button {
+    padding: 8px;
+  }
+
+  .student-library .library-intro {
+    min-height: 0;
+    padding: 22px 16px;
+    border-radius: 15px;
+  }
+
+  .student-library .library-intro > div {
+    max-width: 100%;
+  }
+
+  .student-library .library-intro::after,
+  .student-library .library-intro::before {
+    display: none;
+  }
+
+  .student-library .library-toolbar {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .student-library .exam-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .student-library .exam-row .exam-icon {
+    display: none;
+  }
+
+  .student-library .exam-row button,
+  .student-library .exam-pdf-link {
+    min-width: 0;
+    padding-inline: 10px;
+  }
+}
