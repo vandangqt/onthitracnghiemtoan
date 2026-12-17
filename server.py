@@ -13,7 +13,7 @@ class H(SimpleHTTPRequestHandler):
  def do_GET(self):
   if self.path=='/api/exams':return self.reply(json.loads(db.read_text()) if db.exists() else [])
   if self.path=='/api/session':return self.reply(self.auth())
-  if self.path in ('/','/index.html'):return super().do_GET()
+  if self.path in ('/','/index.html','/student.css','/students.webp','/dang360.svg'):return super().do_GET()
   self.send_error(404)
  def do_POST(self):
   try:
