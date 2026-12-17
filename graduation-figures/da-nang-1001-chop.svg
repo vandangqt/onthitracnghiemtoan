@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335 250" role="img">
+  <title>Hình chóp S.ABC</title>
+  <g fill="none" stroke="#244467" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130 32L65 156L166 211L271 156Z M130 32L166 211"/>
+    <path stroke-dasharray="6 5" d="M65 156H271"/>
+  </g>
+  <g fill="#173651" font-family="Georgia,serif" font-size="19" font-style="italic">
+    <text x="119" y="25">S</text><text x="44" y="164">A</text><text x="157" y="234">B</text><text x="280" y="161">C</text>
+  </g>
+</svg>

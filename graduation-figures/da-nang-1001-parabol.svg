@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" role="img">
+  <title>Hình chữ nhật OABC và phần nằm phía trên parabol</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#234467"/>
+    </marker>
+  </defs>
+  <path d="M60 56H340V224 Q200 336 60 56Z" fill="#cbd7f9"/>
+  <path d="M60 56H340V256" fill="none" stroke="#657b9d" stroke-width="2"/>
+  <path d="M60 56 Q220 376 380 184" fill="none" stroke="#70409c" stroke-width="3"/>
+  <g fill="none" stroke="#234467" stroke-width="1.7" marker-end="url(#arrow)">
+    <path d="M32 256H396"/><path d="M60 279V27"/>
+  </g>
+  <g fill="#173651">
+    <circle cx="60" cy="56" r="3"/><circle cx="340" cy="56" r="3"/><circle cx="340" cy="256" r="3"/><circle cx="260" cy="256" r="3"/>
+  </g>
+  <path d="M100 251v10" stroke="#234467" stroke-width="1.7"/>
+  <g fill="#173651" font-family="Georgia,serif" font-size="17" font-style="italic">
+    <text x="42" y="50">A</text><text x="344" y="47">B(7;5)</text>
+    <text x="41" y="275">O</text><text x="96" y="281">1</text>
+    <text x="341" y="280">C</text><text x="234" y="280">I(5;0)</text>
+    <text x="391" y="275">x</text><text x="69" y="33">y</text>
+    <text x="340" y="196">y = f(x)</text>
+  </g>
+</svg>

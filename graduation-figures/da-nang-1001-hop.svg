@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" role="img">
+  <title>Hình hộp chữ nhật ABCD.A′B′C′D′</title>
+  <g fill="none" stroke="#244467" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M73 208H231L282 162V40H124L73 85Z M73 85H231L282 40 M231 85V208"/>
+    <path stroke-dasharray="6 5" d="M73 208L124 162H282 M124 162V40"/>
+  </g>
+  <g fill="#173651" font-family="Georgia,serif" font-size="19" font-style="italic">
+    <text x="53" y="225">A</text><text x="122" y="185">B</text><text x="292" y="167">C</text><text x="232" y="231">D</text>
+    <text x="48" y="89">A′</text><text x="105" y="27">B′</text><text x="286" y="34">C′</text><text x="216" y="76">D′</text>
+  </g>
+</svg>
