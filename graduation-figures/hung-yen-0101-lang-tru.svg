@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 254" role="img">
+  <title>Lăng trụ đều ABC.A′B′C′</title>
+  <g fill="none" stroke="#244467" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M95 42H247L193 92Z M95 42L82 180L180 230L234 180L247 42 M193 92L180 230"/>
+    <path d="M82 180H234" stroke-dasharray="6 5"/>
+  </g>
+  <g fill="#173651" font-family="Georgia,serif" font-size="19" font-style="italic">
+    <text x="75" y="35">A</text><text x="195" y="108">B</text><text x="254" y="38">C</text>
+    <text x="55" y="189">A′</text><text x="171" y="250">B′</text><text x="241" y="188">C′</text>
+  </g>
+</svg>

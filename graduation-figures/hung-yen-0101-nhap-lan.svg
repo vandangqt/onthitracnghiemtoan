@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 188" role="img">
+  <title>Sơ đồ ô tô nhập làn đường cao tốc từ đường dẫn</title>
+  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 0L8 4L0 8Z" fill="#314b62"/>
+  </marker></defs>
+  <rect width="470" height="188" rx="12" fill="#eef5ee"/>
+  <path d="M0 27H470V111H0Z M0 148Q107 90 198 83H470V111H226Q109 124 0 183Z" fill="#c7d2de"/>
+  <g fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="10 7">
+    <path d="M0 70H470"/><path d="M0 164Q119 100 230 96H460"/>
+  </g>
+  <path d="M167 113Q212 94 249 92L328 92" fill="none" stroke="#314b62" stroke-width="2" marker-end="url(#arrow)"/>
+  <g transform="translate(99 127) rotate(-23)">
+    <rect width="44" height="22" rx="6" fill="#235db0"/>
+    <rect x="12" y="4" width="19" height="14" rx="3" fill="#e3f3ff"/>
+  </g>
+  <g fill="#243e54" font-family="Arial,sans-serif" font-size="15">
+    <text x="330" y="56">Cao tốc</text>
+    <text x="210" y="151">Đường dẫn</text>
+  </g>
+</svg>
